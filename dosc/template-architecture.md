@@ -5,6 +5,7 @@
 | Файл или каталог | Назначение |
 |---|---|
 | `src/main.c`, `tests/hello.cmake` | Стартовое приложение и проверка вывода и кода завершения |
+| `tests/board.sh`, `tests/hello.stdout` | Запуск на плате по SSH и общий эталон вывода для платы и CTest |
 | `CMakeLists.txt`, `CMakePresets.json` | Конфигурация, сборка и тест одним пресетом для каждой архитектуры |
 | `cmake/toolchains/luckfox.cmake` | Кросс-компилятор GCC, sysroot и ARM-эмулятор |
 | `container/Dockerfile` | Linux/amd64 образ с нативными инструментами, тулчейном Rockchip, Copier и средствами для агента |
