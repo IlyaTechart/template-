@@ -1,4 +1,10 @@
-# Стартовый проект на C для Luckfox Pico Ultra W
+# C starter project for the Luckfox Pico Ultra W
+
+Use this template to write a C program on your computer and run it on a Luckfox Pico Ultra W. Start with the included `Hello, world!` example. You can test it on your computer, then build the ARM version and run it in QEMU, which emulates the board’s processor. Both checks work with the board unplugged. When you’re ready, replace the example with your own code in `src/main.c`.
+
+Docker provides the compiler and the Luckfox libraries. Your source files and the programs you build stay in your project folder. The finished application runs on Linux already installed on the board. To use the template with a different board, configure the compiler and libraries for that board.
+
+## Стартовый проект на C для Luckfox Pico Ultra W
 
 Этот шаблон нужен, чтобы написать программу для платы и собрать её на обычном компьютере. В качестве первого примера программа печатает `Hello, world!`. Вы можете собрать её, проверить и только потом заменить пример своим кодом. Для первых двух проверок плата может лежать в коробке.
 
