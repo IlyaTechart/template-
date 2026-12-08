@@ -1,0 +1,8 @@
+{
+  "name": "Luckfox Linux",
+  "dockerComposeFile": "../compose.yaml",
+  "service": "dev",
+  "workspaceFolder": "/workspace",
+  "remoteUser": "dev",
+  "shutdownAction": "stopCompose"
+}

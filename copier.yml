@@ -1,0 +1,13 @@
+_min_copier_version: "9.19.1"
+_exclude:
+  - .git
+  - copier.yml
+  - build
+  - .env
+  - dosc/template-architecture.md
+project_name:
+  type: str
+  help: Имя проекта CMake
+  default: luckfox_app
+  validator: >-
+    {% if not (project_name | regex_search('^[A-Za-z][A-Za-z0-9_-]*$')) %}Используйте латинские буквы, цифры, дефис или подчёркивание.{% endif %}

@@ -1,0 +1,84 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "host",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    },
+    {
+      "name": "luckfox-ultra-w",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      },
+      "toolchainFile": "${sourceDir}/cmake/toolchains/luckfox.cmake"
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "host",
+      "configurePreset": "host"
+    },
+    {
+      "name": "luckfox-ultra-w",
+      "configurePreset": "luckfox-ultra-w"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "host",
+      "configurePreset": "host",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "luckfox-ultra-w",
+      "configurePreset": "luckfox-ultra-w",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
+  ],
+  "workflowPresets": [
+    {
+      "name": "host",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "host"
+        },
+        {
+          "type": "build",
+          "name": "host"
+        },
+        {
+          "type": "test",
+          "name": "host"
+        }
+      ]
+    },
+    {
+      "name": "luckfox-ultra-w",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "luckfox-ultra-w"
+        },
+        {
+          "type": "build",
+          "name": "luckfox-ultra-w"
+        },
+        {
+          "type": "test",
+          "name": "luckfox-ultra-w"
+        }
+      ]
+    }
+  ]
+}

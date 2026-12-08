@@ -1,0 +1,15 @@
+services:
+  dev:
+    platform: linux/amd64
+    build:
+      context: ./container
+      args:
+        DEV_UID: ${DEV_UID:-1000}
+        DEV_GID: ${DEV_GID:-1000}
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+      - codex-home:/home/dev/.codex
+    command: sleep infinity
+volumes:
+  codex-home:
