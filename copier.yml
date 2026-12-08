@@ -1,6 +1,7 @@
 _min_copier_version: "9.19.1"
 _exclude:
   - .git
+  - /.github
   - copier.yml
   - build
   - .env
